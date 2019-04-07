@@ -21,8 +21,8 @@ De cada _widget_ se almacenará la siguiente informacuón
  * [staticStarts](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#staticstarts)
  * [ValorationCard](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#valortioncard)
  * [DistanceMap](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#distancemap)
- * `TagSelector`(https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#tagselector)
- * `Sliders`(https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#sliders)
+ * [TagSelector](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#tagselector)
+ * [Sliders](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#sliders)
 
 
 ***
