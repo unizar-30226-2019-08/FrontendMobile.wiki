@@ -7,6 +7,22 @@ De cada _widget_ se almacenará la siguiente informacuón
 * Breve descripción
 * Fichero contendedor
 * Captura de pantalla
+* Issue asociada
+
+## Índice de widgets
+ * `BubleChat`
+ * `DistanceChip`
+ * `MiniProduct`
+ * `MiniatureChat`
+ * `ProductView`
+ * `RadialButton`
+ * `ReviewCard`
+ * `SocialButtons`
+ * `staticStarts`
+ * `ValorationCard`
+ * `DistanceMap`
+ * `TagSleector`
+ * `Sliders`
 
 
 ***
