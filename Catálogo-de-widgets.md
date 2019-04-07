@@ -26,7 +26,7 @@ De cada _widget_ se almacenará la siguiente informacuón
 
 
 ***
-### BubleChat
+### BubbleChat
  * **Autor**:
  * **Descripción**: 
  * **Fichero**: `nombre_fichero.dart`
