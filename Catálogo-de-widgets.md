@@ -11,18 +11,18 @@ De cada _widget_ se almacenará la siguiente informacuón
 
 ## Índice de widgets
  * [BubbleChat](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#bubblechat)
- * `DistanceChip`
- * `MiniProduct`
- * `MiniatureChat`
- * `ProductView`
- * `RadialButton`
- * `ReviewCard`
- * `SocialButtons`
- * `staticStarts`
- * `ValorationCard`
- * `DistanceMap`
- * `TagSleector`
- * `Sliders`
+ * [DistanceChip](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#distancechip)
+ * [MiniProduct](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#miniproduct)
+ * [MiniatureChat](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#miniaturechat)
+ * [ProductView](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#productview)
+ * [RadialButton](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#radialbutton)
+ * [ReviewCard](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#reviewcard)
+ * [SocialButtons](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#socialbuttons)
+ * [staticStarts](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#staticstarts)
+ * [ValorationCard](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#valortioncard)
+ * [DistanceMap](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#distancemap)
+ * `TagSelector`(https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#tagselector)
+ * `Sliders`(https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#sliders)
 
 
 ***
