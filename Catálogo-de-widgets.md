@@ -43,12 +43,14 @@ De cada _widget_ se almacenará la siguiente informacuón
 ![Captura de pantalla](URL_FOTO_AQUÍ)
 
 ### MiniProduct
- * **Autor**:
- * **Descripción**: 
- * **Fichero**: `nombre_fichero.dart`
- * [_Issue_ asociada](URL_AQUÍ)
- * **Captura de pantalla:**
-![Captura de pantalla](URL_FOTO_AQUÍ)
+ * **Autor**: Yasmina Albero
+ * **Descripción**: visor de un producto que contiene su foto, nombre y precio.
+ * **Fichero**: `mini_product.dart`
+ * [_Issue_ asociada](https://github.com/unizar-30226-2019-08/FrontendMobile/issues/6)
+ * **Captura de pantalla:** 
+
+![](https://user-images.githubusercontent.com/3115756/54241180-8a1df580-4520-11e9-8187-eef76fad23e1.png)
+ 
 
 ### MiniatureChat
  * **Autor**:
@@ -59,12 +61,14 @@ De cada _widget_ se almacenará la siguiente informacuón
 ![Captura de pantalla](URL_FOTO_AQUÍ)
 
 ### ProductView
- * **Autor**:
- * **Descripción**: 
- * **Fichero**: `nombre_fichero.dart`
- * [_Issue_ asociada](URL_AQUÍ)
+ * **Autor**: Yasmina Albero
+ * **Descripción**: miniatura de visualización del producto en la página de compra/búsqueda. Incluye precio, descripción, valoración del vendedor (visionada con el widget [staticStarts](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#staticstarts)),nube de tags, foto, nombre del producto y botón de chat.
+ * **Fichero**: `product_view.dart`
+ * [_Issue_ asociada](https://github.com/unizar-30226-2019-08/FrontendMobile/issues/5)
  * **Captura de pantalla:**
-![Captura de pantalla](URL_FOTO_AQUÍ)
+
+
+![Captura de pantalla](https://user-images.githubusercontent.com/3115756/54241003-1d0a6000-4520-11e9-95a5-69f9974d226b.png)
 
 ### RadialButton
  * **Autor**:
@@ -88,23 +92,26 @@ De cada _widget_ se almacenará la siguiente informacuón
  * **Fichero**: `nombre_fichero.dart`
  * [_Issue_ asociada](URL_AQUÍ)
  * **Captura de pantalla:**
+
 ![Captura de pantalla](URL_FOTO_AQUÍ)
 
-### StaticStarts
- * **Autor**:
- * **Descripción**: 
- * **Fichero**: `nombre_fichero.dart`
- * [_Issue_ asociada](URL_AQUÍ)
+### StaticStars
+ * **Autor**: Yasmina Albero
+ * **Descripción**: visor de una puntuación en una barra con estrellas.
+ * **Fichero**: `static_stars.dart`
+ * [_Issue_ asociada](https://github.com/unizar-30226-2019-08/FrontendMobile/issues/8)
  * **Captura de pantalla:**
-![Captura de pantalla](URL_FOTO_AQUÍ)
+![Captura de pantalla](https://user-images.githubusercontent.com/3115756/54241477-57283180-4521-11e9-90d5-b9a8206c49d1.png)
 
 ### ValorationCard
- * **Autor**:
- * **Descripción**: 
- * **Fichero**: `nombre_fichero.dart`
- * [_Issue_ asociada](URL_AQUÍ)
+ * **Autor**: Yasmina Albero
+ * **Descripción**: visor de la valoración de la transacción de un producto. Incluye nombre y foto de perfil del usuario, foto del producto, fecha de la valoración, valoración (visionada con el widget [staticStarts](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#staticstarts)) y el comentario.
+ * **Fichero**: `static_stars.dart`
+ * [_Issue_ asociada](https://github.com/unizar-30226-2019-08/FrontendMobile/issues/7)
  * **Captura de pantalla:**
-![Captura de pantalla](URL_FOTO_AQUÍ)
+
+
+![Captura de pantalla](https://user-images.githubusercontent.com/3115756/54241378-fdc00280-4520-11e9-8f93-bae7c4f8e15f.png)
 
 ### DistanceMap
  * **Autor**:
