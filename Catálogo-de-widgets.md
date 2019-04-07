@@ -114,7 +114,7 @@ De cada _widget_ se almacenará la siguiente informacuón
  * **Captura de pantalla:**
 ![Captura de pantalla](URL_FOTO_AQUÍ)
 
-### TagSleector
+### Tagelector
  * **Autor**:
  * **Descripción**: 
  * **Fichero**: `nombre_fichero.dart`
