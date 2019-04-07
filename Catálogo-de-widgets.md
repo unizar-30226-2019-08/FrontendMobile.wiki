@@ -1,7 +1,7 @@
 Este es el catálogo de _widgets_ desarrollados en Flutter como base para la aplicación móvil. 
 
 ### Documentación de los _widgets_
-De cada _widget_ se almacenará la siguiente informacuón
+De cada _widget_ se almacenará la siguiente información
 * Nombre
 * Autor
 * Breve descripción
