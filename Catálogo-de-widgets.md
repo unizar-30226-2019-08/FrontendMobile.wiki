@@ -1,4 +1,4 @@
-Este es el catálogo de _widgets_ desarrollados en Flutter como base para la apliación móvil. 
+Este es el catálogo de _widgets_ desarrollados en Flutter como base para la aplicación móvil. 
 
 ### Documnetación de los _widgets_
 De cada _widget_ se almacenará la siguiente informacuón
