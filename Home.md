@@ -6,7 +6,7 @@ Esta es la página principal de la wiki de **Bookalo móvil**. Bookalo es una ap
 
 ## Contenidos
 
-* Catálogo de _widgets_
+* [Catálogo de _widgets_](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets)
 
 ## Autores
 * Equipo Roberta Williamns _(en particular)_
