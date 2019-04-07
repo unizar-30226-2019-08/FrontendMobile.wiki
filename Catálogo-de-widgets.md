@@ -18,7 +18,7 @@ De cada _widget_ se almacenará la siguiente informacuón
  * [RadialButton](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#radialbutton)
  * [ReviewCard](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#reviewcard)
  * [SocialButtons](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#socialbuttons)
- * [staticStarts](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#staticstarts)
+ * [StaticStars](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#staticstars)
  * [ValorationCard](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#valortioncard)
  * [DistanceMap](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#distancemap)
  * [TagSelector](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#tagselector)
