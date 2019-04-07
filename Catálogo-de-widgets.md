@@ -10,7 +10,7 @@ De cada _widget_ se almacenará la siguiente informacuón
 * Issue asociada
 
 ## Índice de widgets
- * `BubleChat`
+ * [BubbleChat](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#bubblechat)
  * `DistanceChip`
  * `MiniProduct`
  * `MiniatureChat`
