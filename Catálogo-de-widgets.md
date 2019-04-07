@@ -26,3 +26,107 @@ De cada _widget_ se almacenará la siguiente informacuón
 
 
 ***
+### BubleChat
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### DistanceChip
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### MiniProduct
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### MiniatureChat
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### ProductView
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### RadialButton
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### ReviewCard
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### SocialButtons
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### StaticStarts
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### ValorationCard
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### DistanceMap
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### TagSleector
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
+### Sliders
+ * **Autor**:
+ * **Descripción**: 
+ * **Fichero**: `nombre_fichero.dart`
+ * [_Issue_ asociada](URL_AQUÍ)
+ * **Captura de pantalla:**
+![Captura de pantalla](URL_FOTO_AQUÍ)
+
