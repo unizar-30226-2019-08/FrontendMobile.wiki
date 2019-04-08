@@ -27,12 +27,12 @@ De cada _widget_ se almacenará la siguiente información
 
 ***
 ### BubbleChat
- * **Autor**:
- * **Descripción**: 
- * **Fichero**: `nombre_fichero.dart`
+ * **Autor**:José Manuel Romero
+ * **Descripción**: Globo de cada uno de los mensajes en una conversación de chat
+ * **Fichero**: `bubble_chat.dart`
  * [_Issue_ asociada](URL_AQUÍ)
  * **Captura de pantalla:**
-![Captura de pantalla](URL_FOTO_AQUÍ)
+![Captura de pantalla]
 
 ### DistanceChip
  * **Autor**:
