@@ -28,17 +28,17 @@ De cada _widget_ se almacenará la siguiente información
 ***
 ### BubbleChat
  * **Autor**:José Manuel Romero
- * **Descripción**: Globo de cada uno de los mensajes en una conversación de chat
+ * **Descripción**: Globo de cada uno de los mensajes en una conversación de chat, que contiene el mensaje, la fecha de envío y un icono que indica si se ha enviado el mensaje o no
  * **Fichero**: `bubble_chat.dart`
- * [_Issue_ asociada](URL_AQUÍ)
- * **Captura de pantalla:**
-![Captura de pantalla]
+ * [_Issue_ asociada]https://github.com/unizar-30226-2019-08/FrontendMobile/issues/1
+ * **Captura de pantalla:**https://user-images.githubusercontent.com/3115756/54239943-f139ab00-451c-11e9-824a-86c946fc6e6c.png
+
 
 ### DistanceChip
  * **Autor**:
  * **Descripción**: 
  * **Fichero**: `nombre_fichero.dart`
- * [_Issue_ asociada](URL_AQUÍ)
+ * [_Issue_ asociada]
  * **Captura de pantalla:**
 ![Captura de pantalla](URL_FOTO_AQUÍ)
 
@@ -53,12 +53,12 @@ De cada _widget_ se almacenará la siguiente información
  
 
 ### MiniatureChat
- * **Autor**:
- * **Descripción**: 
- * **Fichero**: `nombre_fichero.dart`
- * [_Issue_ asociada](URL_AQUÍ)
+ * **Autor**:José Manuel Romero
+ * **Descripción**: Miniatura de cada uno de los chats abiertos de un usuario
+ * **Fichero**: `miniature_chat.dart`
+ * [_Issue_ asociada]https://github.com/unizar-30226-2019-08/FrontendMobile/issues/2
  * **Captura de pantalla:**
-![Captura de pantalla](URL_FOTO_AQUÍ)
+https://user-images.githubusercontent.com/3115756/54240301-f9deb100-451d-11e9-899d-7248eae767d9.pngÍ)
 
 ### ProductView
  * **Autor**: Yasmina Albero
@@ -78,13 +78,13 @@ De cada _widget_ se almacenará la siguiente información
  * **Captura de pantalla:**
 ![Captura de pantalla](URL_FOTO_AQUÍ)
 
-### ReviewCard
- * **Autor**:
- * **Descripción**: 
- * **Fichero**: `nombre_fichero.dart`
- * [_Issue_ asociada](URL_AQUÍ)
+### ValorationCard
+ * **Autor**:José Manuel Romero
+ * **Descripción**: Tabla de valoración de un usuario al finalizar una compra/venta.Requiere que el usaurio añade un comentario de mínimo 4 caracteres y máximo 1000 y una valoración con el sistema de estrellas
+ * **Fichero**: `valoration_card.dart`
+ * [_Issue_ asociada]https://github.com/unizar-30226-2019-08/FrontendMobile/issues/3
  * **Captura de pantalla:**
-![Captura de pantalla](URL_FOTO_AQUÍ)
+https://user-images.githubusercontent.com/3115756/54240448-5a6dee00-451e-11e9-8a49-af8faaa764d9.png
 
 ### SocialButtons
  * **Autor**:
@@ -103,7 +103,7 @@ De cada _widget_ se almacenará la siguiente información
  * **Captura de pantalla:**
 ![Captura de pantalla](https://user-images.githubusercontent.com/3115756/54241477-57283180-4521-11e9-90d5-b9a8206c49d1.png)
 
-### ValorationCard
+### ReviewCard
  * **Autor**: Yasmina Albero
  * **Descripción**: visor de la valoración de la transacción de un producto. Incluye nombre y foto de perfil del usuario, foto del producto, fecha de la valoración, valoración (visionada con el widget [staticStarts](https://github.com/unizar-30226-2019-08/FrontendMobile/wiki/Cat%C3%A1logo-de-widgets#staticstarts)) y el comentario.
  * **Fichero**: `static_stars.dart`
