@@ -31,7 +31,9 @@ De cada _widget_ se almacenará la siguiente información
  * **Descripción**: Globo de cada uno de los mensajes en una conversación de chat, que contiene el mensaje, la fecha de envío y un icono que indica si se ha enviado el mensaje o no
  * **Fichero**: `bubble_chat.dart`
  * [_Issue_ asociada](https://github.com/unizar-30226-2019-08/FrontendMobile/issues/1)
- * **Captura de pantalla:**![](https://user-images.githubusercontent.com/3115756/54239943-f139ab00-451c-11e9-824a-86c946fc6e6c.png)
+ * **Captura de pantalla:**
+
+![](https://user-images.githubusercontent.com/3115756/54239943-f139ab00-451c-11e9-824a-86c946fc6e6c.png)
 
 
 ### DistanceChip
@@ -58,6 +60,7 @@ De cada _widget_ se almacenará la siguiente información
  * **Fichero**: `miniature_chat.dart`
  * [_Issue_ asociada](https://github.com/unizar-30226-2019-08/FrontendMobile/issues/2)
  * **Captura de pantalla:**
+
 ![](https://user-images.githubusercontent.com/3115756/54240301-f9deb100-451d-11e9-899d-7248eae767d9.png)
 
 ### ProductView
